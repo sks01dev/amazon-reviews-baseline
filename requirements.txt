@@ -1,0 +1,11 @@
+numpy
+pandas
+nltk
+matplotlib
+seaborn
+scikit-learn
+gensim
+tqdm
+beautifulsoup4
+lxml
+notebook
